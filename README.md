@@ -96,23 +96,38 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ditto Live Agentic Access](https://apis.io/agentic-access/ditto-live/ditto-live-agentic-access/)
+- [Ditto Agentic Access](https://apis.io/agentic-access/ditto-live/ditto-live-agentic-access/)
 
-#### JSON Schema (11)
+#### JSON Schema (29)
 
 The data models the API reads and writes.
 
+- [AddProviderRequest](https://apis.io/schemas/ditto-live/ditto-live-add-provider-request/)
+- [ApiKey](https://apis.io/schemas/ditto-live/ditto-live-api-key/)
 - [ApiKey](https://apis.io/schemas/ditto-live/ditto-live-apikey/)
 - [App](https://apis.io/schemas/ditto-live/ditto-live-app/)
+- [BigPeerReplication](https://apis.io/schemas/ditto-live/ditto-live-big-peer-replication/)
 - [BigPeerReplication](https://apis.io/schemas/ditto-live/ditto-live-bigpeer-replication/)
+- [CountRequest](https://apis.io/schemas/ditto-live/ditto-live-count-request/)
+- [CountResponse](https://apis.io/schemas/ditto-live/ditto-live-count-response/)
+- [DataBridgeObject](https://apis.io/schemas/ditto-live/ditto-live-data-bridge-object/)
+- [DataBridgeRequest](https://apis.io/schemas/ditto-live/ditto-live-data-bridge-request/)
 - [DataBridge](https://apis.io/schemas/ditto-live/ditto-live-databridge/)
 - [Document](https://apis.io/schemas/ditto-live/ditto-live-document/)
+- [FindByIdRequest](https://apis.io/schemas/ditto-live/ditto-live-find-by-id-request/)
+- [FindRequest](https://apis.io/schemas/ditto-live/ditto-live-find-request/)
 - [FindRequest](https://apis.io/schemas/ditto-live/ditto-live-findrequest/)
 - [FindResponse](https://apis.io/schemas/ditto-live/ditto-live-findresponse/)
+- [ListResponse_ApiKey](https://apis.io/schemas/ditto-live/ditto-live-list-response-api-key/)
+- [ListResponse_App](https://apis.io/schemas/ditto-live/ditto-live-list-response-app/)
+- [ListResponse_DataBridgeObject](https://apis.io/schemas/ditto-live/ditto-live-list-response-data-bridge-object/)
+- [QueryRequest](https://apis.io/schemas/ditto-live/ditto-live-query-request/)
+- [QueryResponse](https://apis.io/schemas/ditto-live/ditto-live-query-response/)
 - [QueryRequest](https://apis.io/schemas/ditto-live/ditto-live-queryrequest/)
 - [QueryResponse](https://apis.io/schemas/ditto-live/ditto-live-queryresponse/)
-- [WriteRequest](https://apis.io/schemas/ditto-live/ditto-live-writerequest/)
-- [WriteResponse](https://apis.io/schemas/ditto-live/ditto-live-writeresponse/)
+- [RemoteExecuteRequest](https://apis.io/schemas/ditto-live/ditto-live-remote-execute-request/)
+- [RemoteExecuteResponse](https://apis.io/schemas/ditto-live/ditto-live-remote-execute-response/)
+- …and 4 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -130,12 +145,12 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Ditto Live Store Execute Request Example](https://apis.io/examples/ditto-live/ditto-live-store-execute-request-example/)
-- [Ditto Live Store Execute Response Example](https://apis.io/examples/ditto-live/ditto-live-store-execute-response-example/)
-- [Ditto Live Store Find Request Example](https://apis.io/examples/ditto-live/ditto-live-store-find-request-example/)
-- [Ditto Live Store Find Response Example](https://apis.io/examples/ditto-live/ditto-live-store-find-response-example/)
-- [Ditto Live Store Write Request Example](https://apis.io/examples/ditto-live/ditto-live-store-write-request-example/)
-- [Ditto Live Store Write Response Example](https://apis.io/examples/ditto-live/ditto-live-store-write-response-example/)
+- [Ditto Store Execute Request Example](https://apis.io/examples/ditto-live/ditto-live-store-execute-request-example/)
+- [Ditto Store Execute Response Example](https://apis.io/examples/ditto-live/ditto-live-store-execute-response-example/)
+- [Ditto Store Find Request Example](https://apis.io/examples/ditto-live/ditto-live-store-find-request-example/)
+- [Ditto Store Find Response Example](https://apis.io/examples/ditto-live/ditto-live-store-find-response-example/)
+- [Ditto Store Write Request Example](https://apis.io/examples/ditto-live/ditto-live-store-write-request-example/)
+- [Ditto Store Write Response Example](https://apis.io/examples/ditto-live/ditto-live-store-write-response-example/)
 
 #### Collections (6)
 
@@ -148,37 +163,38 @@ Postman and Open Collection request collections.
 - [Ditto HTTP RPC API Keys Store API](https://apis.io/collections/ditto-live/open-ditto-live-store-api/)
 - [Ditto HTTP RPC API Keys Sync API](https://apis.io/collections/ditto-live/open-ditto-live-sync-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Ditto — jsonschema rules](https://apis.io/rules/ditto-live/ditto-live-jsonschema-spectral-rules/)
+- [Ditto API Rules](https://apis.io/rules/ditto-live/ditto-live-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ditto Live Authentication](https://apis.io/security/ditto-live/ditto-live-authentication/)
-- [Ditto Live Domain Security](https://apis.io/security/ditto-live/ditto-live-domain-security/)
-- [Ditto Live Trust Center](https://apis.io/security/ditto-live/ditto-live-trust-center/)
+- [Ditto Authentication](https://apis.io/security/ditto-live/ditto-live-authentication/)
+- [Ditto Domain Security](https://apis.io/security/ditto-live/ditto-live-domain-security/)
+- [Ditto Trust Center](https://apis.io/security/ditto-live/ditto-live-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ditto Live Plans Pricing](https://apis.io/plans/ditto-live/ditto-live-plans-pricing/)
+- [Ditto Plans Pricing](https://apis.io/plans/ditto-live/ditto-live-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ditto Live Rate Limits](https://apis.io/rate-limits/ditto-live/ditto-live-rate-limits/)
+- [Ditto Rate Limits](https://apis.io/rate-limits/ditto-live/ditto-live-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ditto Live Finops](https://apis.io/finops/ditto-live/ditto-live-finops/)
+- [Ditto Finops](https://apis.io/finops/ditto-live/ditto-live-finops/)
 
 ## Where to find this API
 
@@ -186,25 +202,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ditto.com)
 - [Documentation](https://docs.ditto.live)
+- [Getting started](https://docs.ditto.live/home/introduction)
+- [API reference](https://docs.ditto.live/llms.txt)
 - [Pricing](https://www.ditto.com/pricing/cloud-sync)
 - [Changelog](https://docs.ditto.live/changelog)
 - [Blog](https://www.ditto.com/blog)
+- [Compliance](https://trust.ditto.com/)
+- [Privacy policy](https://www.ditto.com/legal/privacy-policy)
 - [GitHub](https://github.com/getditto)
 
 ## API Evangelist rating
 
-**Kin Score 36.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
-| Contract quality | 51.7 |
+| Contract quality | 57.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 26.3 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 34.5 |
+| Access clarity | 21.3 |
 
-**Agent readiness 30.8** — agent-ready
+**Agent readiness 29.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -227,8 +247,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ditto-live/](https://apis.io/providers/ditto-live/).
 
