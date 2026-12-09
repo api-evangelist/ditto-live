@@ -205,6 +205,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.ditto.live/home/introduction)
 - [API reference](https://docs.ditto.live/llms.txt)
 - [Pricing](https://www.ditto.com/pricing/cloud-sync)
+- [Support](https://support.ditto.com)
 - [Changelog](https://docs.ditto.live/changelog)
 - [Blog](https://www.ditto.com/blog)
 - [Compliance](https://trust.ditto.com/)
